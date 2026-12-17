@@ -1,0 +1,11 @@
+id,intitule,type,propriete,valeur,s_applique_a,statut_source
+R01,Longueur de piste minimale au décollage,piste,required_runway_m,selon type d'avion (OpenAP/constructeur),Aircraft,hypothèse de travail
+R02,Longueur de piste minimale à l'atterrissage,piste,required_runway_m,selon type d'avion,Aircraft,hypothèse de travail
+R03,Autonomie suffisante pour la distance de la route,performance,range_km,distance <= autonomie x 0.9,Aircraft,hypothèse de travail
+R04,Vent traversier maximal à l'atterrissage,sécurité,crosswind_kt,25,Aircraft,hypothèse ; limites par type à vérifier
+R05,Rafales maximales à l'atterrissage,sécurité,gust_kt,40,Airport,hypothèse de travail
+R06,Visibilité minimale pour opérer,météo,visibility_m,800,Airport,hypothèse ; minima réels à vérifier (AIP)
+R07,Couvre-feu nocturne (bruit),horaire,curfew,à relever dans l'AIP de chaque pays,Airport,À COMPLÉTER depuis l'AIP
+R08,Aéroport de dégagement à moins de X km,sécurité,alternate_km,500,Route,hypothèse de travail
+R09,Survol de zone à risque : éviter ou signaler,espace aérien,risk_zone,Tripoli FIR (HLLL) : consulter les bulletins EASA,Airspace,À VÉRIFIER sur easa.europa.eu
+R10,Équipage et temps de vol maximal par jour,exploitation,max_flight_hours,à définir,Aircraft,hypothèse de travail

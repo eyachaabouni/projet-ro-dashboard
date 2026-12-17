@@ -1,0 +1,9 @@
+neo4j_config.py
+*.env
+.env
+__pycache__/
+*.pyc
+streamlit_log.txt
+.ipynb_checkpoints/
+data/raw/
+depot_github/

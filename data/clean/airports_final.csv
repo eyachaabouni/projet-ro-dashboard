@@ -1,0 +1,21 @@
+icao,iata,name,municipality,iso_country,latitude_deg,longitude_deg,elevation_ft,type,runway_max_m,fir_code
+DAAG,ALG,Houari Boumediene Airport,Algiers,DZ,36.693886,3.214531,82.0,large_airport,3500.0,DAAA
+DABB,AAE,Annaba Rabah Bitat Airport,Annaba,DZ,36.826781,7.81334,16.0,large_airport,3000.0,DAAA
+DABC,CZL,Mohamed Boudiaf International Airport,Constantine,DZ,36.276001,6.62039,2265.0,large_airport,3000.0,DAAA
+DAOO,ORN,Oran Es-Sénia (Ahmed Ben Bella) International Airport,Es-Sénia,DZ,35.620648,-0.622486,295.0,large_airport,3600.0,DAAA
+DTKA,TBJ,Tabarka-Aïn Draham International Airport,Tabarka,TN,36.98,8.87694,230.0,medium_airport,2870.0,DTTC
+DTMB,MIR,Monastir Habib Bourguiba International Airport,Monastir,TN,35.75809860229492,10.75469970703125,9.0,medium_airport,2950.0,DTTC
+DTNH,NBE,Enfidha - Hammamet International Airport,Enfidha,TN,36.075833,10.438611,21.0,medium_airport,3300.0,DTTC
+DTTA,TUN,Tunis Carthage International Airport,Tunis,TN,36.851002,10.2272,22.0,large_airport,3200.0,DTTC
+DTTJ,DJE,Djerba Zarzis International Airport,Mellita,TN,33.873719,10.7773,19.0,large_airport,3100.0,DTTC
+DTTX,SFA,Sfax Thyna International Airport,Sfax,TN,34.717999,10.691,85.0,medium_airport,3000.0,DTTC
+DTTZ,TOE,Tozeur Nefta International Airport,Tozeur,TN,33.939701080322266,8.110560417175293,287.0,medium_airport,3225.0,DTTC
+HLLB,BEN,Benina International Airport,Benina,LY,32.096802,20.269501,433.0,large_airport,3576.0,HLLL
+HLLM,MJI,Mitiga International Airport,Tripoli,LY,32.89177,13.287878,36.0,large_airport,3400.0,HLLL
+LFML,MRS,Marseille Provence Airport,"Marignane, Bouches-du-Rhône",FR,43.438088,5.2125,74.0,large_airport,3500.0,LFMM
+LFPG,CDG,Charles de Gaulle International Airport,"Paris (Roissy-en-France, Val-d'Oise)",FR,49.00896,2.554117,392.0,large_airport,4215.0,LFMM
+LICC,CTA,Catania-Fontanarossa Airport,Catania,IT,37.466801,15.0664,39.0,large_airport,2435.0,LIRR
+LICJ,PMO,Falcone–Borsellino Airport,Palermo,IT,38.175999,13.091,65.0,large_airport,3326.0,LIRR
+LIMC,MXP,Milan Malpensa International Airport,Ferno (VA),IT,45.6306,8.72811,768.0,large_airport,3920.0,LIMM
+LIRF,FCO,Rome–Fiumicino Leonardo da Vinci International Airport,Rome,IT,41.804532,12.251998,13.0,large_airport,3902.0,LIRR
+LMML,MLA,Malta International Airport,Valletta,MT,35.845932,14.491546,300.0,large_airport,3350.0,LMMM
