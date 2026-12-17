@@ -41,10 +41,10 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-DOSSIER_DEFAUT = os.environ.get(
-    "PROJET_CLEAN",
-    os.path.join(os.path.expanduser("~"), "Documents", "projet_RO", "data", "clean"),
-)
+_ICI = os.path.dirname(os.path.abspath(__file__))
+_LOCAL = os.path.join(_ICI, "data", "clean")          # dossier à côté de app.py (GitHub / Streamlit Cloud)
+_ANCIEN = os.path.join(os.path.expanduser("~"), "Documents", "projet_RO", "data", "clean")
+DOSSIER_DEFAUT = os.environ.get("PROJET_CLEAN", _LOCAL if os.path.isdir(_LOCAL) else _ANCIEN)
 OBJECTIFS = ["Coût carburant", "Durée", "CO2", "Risque météo", "Inconfort"]
 PRESETS = {
     "Économique": [0.60, 0.10, 0.10, 0.10, 0.10],
